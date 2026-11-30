@@ -24,9 +24,8 @@ Testing the C Program for the desired output.
 # PROGRAM:
 
 ## C Program that illustrate communication between two process using unnamed pipes using Linux API system calls
-
 ```
-// C Program that illustrate communication between two process using unnamed pipes
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/types.h> 
@@ -100,22 +99,17 @@ void client(int wfd, int rfd) {
     // Print file contents
     write(1, buff, n);
 }
-
-
-
 ```
+
 
 
 
 ## OUTPUT
-
-![Alt text](./img/ex03-1.png)
+<img width="610" height="371" alt="image" src="https://github.com/user-attachments/assets/4c728b0b-8f75-460f-bcf6-4aa9822bf4a9" />
 
 
 ## C Program that illustrate communication between two process using named pipes using Linux API system calls
-
 ```
-//C Program that illustrate communication between two process using named pipes
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
@@ -202,18 +196,13 @@ void client() {
 
     close(fifo_fd);
 }
-
-
-
-
 ```
 
 
 
 
 ## OUTPUT
-
-![Alt text](./img/ex03-2.png)
+<img width="645" height="355" alt="image" src="https://github.com/user-attachments/assets/43d32c92-3735-4a2c-951a-fcf0d63e50fd" />
 
 
 # RESULT:
